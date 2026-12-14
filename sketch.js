@@ -1,4 +1,3 @@
-let focusPoint
 let tileSize
 const tileCount = 16
 
@@ -13,12 +12,15 @@ const defaultColors = new Map([
 function setup() {
 	createCanvas(1024, 1024)
 
-	focusPoint = createVector(width / 2, height / 2)
+	noiseSeed(1957)
+
 	tileSize = min(width, height) / tileCount
 
 	noStroke()
 	rectMode(CENTER)
+}
 
+function draw() {
 	background(getColor('background'))
 
 	for (let x = 0; x < tileCount; x++) {
@@ -34,9 +36,11 @@ function setup() {
 }
 
 function tilePosition(x, y) {
+	const offsetX = (noise(x + y) - 0.5) * (tileSize * 0.04)
+	const offsetY = (noise(y - x) - 0.5) * (tileSize * 0.04)
 	return createVector(
-		(tileSize / 2) + (x * tileSize),
-		(tileSize / 2) + (y * tileSize),
+		(tileSize / 2) + (x * tileSize) + offsetX,
+		(tileSize / 2) + (y * tileSize) + offsetY,
 	)
 }
 
