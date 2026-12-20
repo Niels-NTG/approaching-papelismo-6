@@ -93,13 +93,13 @@ function getColor(key) {
 }
 
 function keyPressed() {
-	if (key === 'ArrowRight') {
+	if (key === 'ArrowRight' || key === 'd') {
 		tileCount++
-	} else if (key === 'ArrowLeft') {
+	} else if (key === 'ArrowLeft' || key === 'a') {
 		tileCount--
-	} else if (key === 'ArrowUp') {
+	} else if (key === 'ArrowUp' || key === 'w') {
 		curveDepthModifier += 0.02
-	} else if (key === 'ArrowDown') {
+	} else if (key === 'ArrowDown' || key === 's') {
 		curveDepthModifier -= 0.02
 	} else if (key === 'c') {
 		colorPaletteIndex++

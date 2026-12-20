@@ -5,6 +5,6 @@ Experiment to reproduce the 1957 painting Papelismo 6 by Argentinian-French Op a
 [Live demo](https://ntg.itch.io/approaching-papelismo-6)
 
 ### Controls:
-- `ArrowLeft`/`ArrowRight`: decrease/increase grid size
-- `ArrowUp`/`ArrowDown`: adjust scaling curve
+- `ArrowLeft`/`ArrowRight` `A`/`D`: decrease/increase grid size
+- `ArrowUp`/`ArrowDown` `W`/`S`: adjust scaling curve
 - `C`: switch to alternative colour palettes
